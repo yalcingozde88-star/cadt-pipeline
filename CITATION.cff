@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the accompanying article."
+title: "CADT: reproducible ML for drug–target affinity, ADMET, and confidence-gated docking triage"
+abstract: >-
+  Source code and reproduction artifacts for a transparent, fully reproducible
+  machine-learning pipeline that predicts drug–target binding affinity and ADMET
+  developability on open Therapeutics Data Commons data, and routes compounds with
+  a confidence-gated affinity–ADMET docking-triage cascade (CADT).
+authors:
+  - family-names: "Yalcin Ozkat"
+    given-names: "Gozde"
+    orcid: "https://orcid.org/0000-0002-9689-2239"
+    affiliation: "Department of Bioengineering, Recep Tayyip Erdogan University, Rize, Turkey"
+license: MIT
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/yalcingozde88-star/cadt-pipeline"
+keywords:
+  - machine learning
+  - drug discovery
+  - drug–target affinity
+  - ADMET
+  - Therapeutics Data Commons
+preferred-citation:
+  type: article
+  title: "Reproducible Machine Learning for Drug–Target Affinity and ADMET Prediction with Confidence-Gated Docking Triage"
+  authors:
+    - family-names: "Yalcin Ozkat"
+      given-names: "Gozde"
+      orcid: "https://orcid.org/0000-0002-9689-2239"
+  journal: "Pharmaceutics"
+  year: 2026

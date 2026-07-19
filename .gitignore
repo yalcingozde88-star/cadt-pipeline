@@ -1,0 +1,17 @@
+# TDC raw-data cache (re-downloaded automatically on first run)
+data/
+*.tab
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# run logs
+*.log
+
+# OS / editor
+.DS_Store

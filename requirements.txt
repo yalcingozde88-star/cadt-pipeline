@@ -1,0 +1,11 @@
+# Reproducibility environment for the CADT pipeline (Python 3.12.3)
+# Install:  python -m pip install -r requirements.txt
+PyTDC==1.0.0
+rdkit==2023.09.6
+xgboost==3.2.0
+scikit-learn==1.2.2
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.17.1
+torch==2.6.0
+matplotlib
